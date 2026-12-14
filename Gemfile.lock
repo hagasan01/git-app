@@ -276,6 +276,8 @@ DEPENDENCIES
   stimulus-rails
   turbo-rails
   tzinfo-data
+  devise
+  pry-rails
   web-console
 
 RUBY VERSION
